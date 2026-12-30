@@ -1,0 +1,405 @@
+{
+  "shots": [
+    {
+      "file": "1-dispatch.png",
+      "caption": "Every delivery order on one board, from New to On the way",
+      "device": "desktop",
+      "path": "demo/#/dispatch",
+      "steps": [
+        {
+          "wait": 400
+        }
+      ]
+    },
+    {
+      "file": "2-customer-order.png",
+      "caption": "Customers order on their phone and pay cash on delivery or by bank transfer",
+      "device": "phone",
+      "path": "demo/#/order",
+      "steps": [
+        {
+          "click": "[data-add=\"cbiryani\"]"
+        },
+        {
+          "click": "[data-inc=\"cbiryani\"]"
+        },
+        {
+          "click": "[data-add=\"bpulao\"]"
+        },
+        {
+          "eval": "window.scrollTo(0, 0)"
+        },
+        {
+          "wait": 300
+        }
+      ]
+    },
+    {
+      "file": "3-assign-rider.png",
+      "caption": "Assign a rider, with free riders first and riders going to the same area marked",
+      "device": "desktop",
+      "path": "demo/#/dispatch",
+      "steps": [
+        {
+          "click": "[data-no=\"2141\"] [data-act=\"assign\"]"
+        },
+        {
+          "wait": 400
+        }
+      ]
+    },
+    {
+      "file": "4-tracking.png",
+      "caption": "The customer follows the order and sees which rider is coming",
+      "device": "phone",
+      "path": "demo/#/order",
+      "steps": [
+        {
+          "click": "[data-add=\"cbiryani\"]"
+        },
+        {
+          "click": "[data-cat=\"bbq\"]"
+        },
+        {
+          "click": "[data-add=\"tikka\"]"
+        },
+        {
+          "click": "#open-cart"
+        },
+        {
+          "fill": [
+            "#co-name",
+            "Ayesha Khan"
+          ]
+        },
+        {
+          "fill": [
+            "#co-phone",
+            "0300-0000001"
+          ]
+        },
+        {
+          "select": [
+            "#co-area",
+            "a2"
+          ]
+        },
+        {
+          "fill": [
+            "#co-address",
+            "House 21, Street 7"
+          ]
+        },
+        {
+          "click": "#place-order"
+        },
+        {
+          "goto": "demo/#/dispatch"
+        },
+        {
+          "click": "[data-no=\"2148\"] [data-act=\"advance\"]"
+        },
+        {
+          "click": "[data-no=\"2148\"] [data-act=\"assign\"]"
+        },
+        {
+          "click": "[data-pick=\"r2\"]"
+        },
+        {
+          "click": "[data-no=\"2148\"] [data-act=\"advance\"]"
+        },
+        {
+          "goto": "demo/#/rider?id=r2"
+        },
+        {
+          "click": "[data-pickup]"
+        },
+        {
+          "goto": "demo/#/order"
+        },
+        {
+          "click": ".track-banner"
+        },
+        {
+          "wait": 6000
+        }
+      ]
+    },
+    {
+      "file": "5-rider-app.png",
+      "caption": "Riders see the address, a call button and the cash to collect",
+      "device": "phone",
+      "path": "demo/#/rider?id=r3",
+      "steps": [
+        {
+          "wait": 300
+        }
+      ]
+    },
+    {
+      "file": "6-riders.png",
+      "caption": "See what each rider is doing and take in the cash they collected",
+      "device": "desktop",
+      "path": "demo/#/riders",
+      "steps": [
+        {
+          "wait": 300
+        }
+      ]
+    },
+    {
+      "file": "7-report.png",
+      "caption": "The delivery time report shows where the minutes go: kitchen, waiting and road",
+      "device": "desktop",
+      "path": "demo/#/report",
+      "fullPage": true,
+      "steps": [
+        {
+          "click": "[data-range=\"week\"]"
+        },
+        {
+          "wait": 300
+        }
+      ]
+    },
+    {
+      "file": "8-settings.png",
+      "caption": "Set your promised time, delivery areas and fees, and the menu",
+      "device": "desktop",
+      "path": "demo/#/settings",
+      "steps": [
+        {
+          "wait": 300
+        }
+      ]
+    }
+  ],
+  "social": "2-customer-order.png",
+  "video": {
+    "title": "Food Delivery Dispatch",
+    "subtitle": "Orders come in, riders go out, and you see every minute from kitchen to door.",
+    "scenes": [
+      {
+        "caption": "A customer orders on their phone",
+        "panes": [
+          {
+            "id": "cust",
+            "device": "phone",
+            "path": "demo/#/order",
+            "label": "Customer phone"
+          },
+          {
+            "id": "desk",
+            "device": "tablet",
+            "path": "demo/#/dispatch",
+            "label": "Dispatch board"
+          }
+        ],
+        "steps": [
+          {
+            "frame": "cust",
+            "click": "[data-add=\"cbiryani\"]",
+            "after": 700
+          },
+          {
+            "frame": "cust",
+            "click": "[data-inc=\"cbiryani\"]",
+            "after": 700
+          },
+          {
+            "frame": "cust",
+            "click": "[data-add=\"tikka\"]",
+            "after": 700
+          },
+          {
+            "frame": "cust",
+            "click": "#open-cart",
+            "after": 800
+          },
+          {
+            "frame": "cust",
+            "fill": [
+              "#co-name",
+              "Ayesha Khan"
+            ],
+            "after": 400
+          },
+          {
+            "frame": "cust",
+            "fill": [
+              "#co-phone",
+              "0300-0000001"
+            ],
+            "after": 400
+          },
+          {
+            "frame": "cust",
+            "select": [
+              "#co-area",
+              "a2"
+            ],
+            "after": 500
+          },
+          {
+            "frame": "cust",
+            "fill": [
+              "#co-address",
+              "House 21, Street 7"
+            ],
+            "after": 600
+          }
+        ],
+        "hold": 500,
+        "lead": 700
+      },
+      {
+        "caption": "Dispatch gets it at once",
+        "keep": true,
+        "steps": [
+          {
+            "frame": "cust",
+            "click": "#place-order",
+            "after": 1400
+          }
+        ],
+        "hold": 900,
+        "lead": 700
+      },
+      {
+        "caption": "The kitchen starts cooking",
+        "keep": true,
+        "steps": [
+          {
+            "frame": "desk",
+            "click": "[data-no=\"2148\"] [data-act=\"advance\"]",
+            "after": 1400
+          }
+        ],
+        "hold": 700,
+        "lead": 700
+      },
+      {
+        "caption": "Assign a free rider",
+        "panes": [
+          {
+            "id": "desk",
+            "device": "tablet",
+            "path": "demo/#/dispatch",
+            "label": "Dispatch board"
+          },
+          {
+            "id": "rider",
+            "device": "phone",
+            "path": "demo/#/rider?id=r2",
+            "label": "Rider phone, Usman"
+          }
+        ],
+        "steps": [
+          {
+            "frame": "desk",
+            "click": "[data-no=\"2148\"] [data-act=\"assign\"]",
+            "after": 1100
+          },
+          {
+            "frame": "desk",
+            "click": "[data-pick=\"r2\"]",
+            "after": 1400
+          },
+          {
+            "frame": "desk",
+            "click": "[data-no=\"2148\"] [data-act=\"advance\"]",
+            "after": 1200
+          }
+        ],
+        "hold": 600,
+        "lead": 700
+      },
+      {
+        "caption": "The rider picks it up",
+        "keep": true,
+        "steps": [
+          {
+            "frame": "rider",
+            "click": "[data-pickup]",
+            "after": 1400
+          }
+        ],
+        "hold": 700,
+        "lead": 700
+      },
+      {
+        "caption": "Delivered, cash collected",
+        "panes": [
+          {
+            "id": "rider",
+            "device": "phone",
+            "path": "demo/#/rider?id=r2",
+            "label": "Rider phone, Usman"
+          },
+          {
+            "id": "cust",
+            "device": "phone",
+            "path": "demo/#/order",
+            "label": "Customer phone"
+          }
+        ],
+        "steps": [
+          {
+            "frame": "cust",
+            "click": ".track-banner",
+            "after": 1100
+          },
+          {
+            "frame": "rider",
+            "click": "[data-deliver]",
+            "after": 1500
+          }
+        ],
+        "hold": 800,
+        "lead": 700
+      },
+      {
+        "caption": "Take the cash back in",
+        "device": "desktop",
+        "path": "demo/#/riders",
+        "steps": [
+          {
+            "frame": "main",
+            "click": "[data-settle=\"r2\"]",
+            "after": 1300
+          },
+          {
+            "frame": "main",
+            "click": "#confirm-settle",
+            "after": 1200
+          }
+        ],
+        "hold": 700,
+        "lead": 700
+      },
+      {
+        "caption": "See where the minutes go",
+        "device": "desktop",
+        "path": "demo/#/report",
+        "steps": [
+          {
+            "frame": "main",
+            "wait": 600
+          },
+          {
+            "frame": "main",
+            "click": "[data-range=\"week\"]",
+            "after": 1300
+          },
+          {
+            "frame": "main",
+            "hover": ".hit >> nth=-2",
+            "after": 1300
+          }
+        ],
+        "hold": 800,
+        "lead": 700
+      }
+    ]
+  }
+}

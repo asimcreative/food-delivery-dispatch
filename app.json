@@ -1,0 +1,53 @@
+{
+  "name": "food-delivery-dispatch",
+  "title": "Food Delivery Dispatch",
+  "headline": "delivery dispatch board for restaurants, with rider assignment, a rider app, order tracking and a delivery time report",
+  "description": "Restaurant delivery dispatch: assign riders, track orders and times",
+  "intro": "Food Delivery Dispatch is a free, open-source delivery dispatch board for restaurants that shows every incoming delivery order, lets you assign a rider and follows each order from cooking to the customer's door. It runs in the browser with sample data, so you can try every screen without creating an account.",
+  "audience": "It is for restaurant, takeaway and cloud kitchen owners who run their own delivery riders and want to see how a dispatch screen would work before they spend money on one, and for developers who build systems for them. Owners see the full flow: an order comes in from the customer's phone or a phone call, the kitchen cooks it, a rider is assigned, the rider picks it up and delivers it, the cash comes back to the counter and the report shows how long it all took. Developers get small, readable plain JavaScript with no build step that they can take apart and build on.",
+  "accent": "#0f766e",
+  "topics": ["food-delivery", "delivery-management", "dispatch", "rider-app", "restaurant", "restaurant-management", "order-tracking", "delivery-tracking", "cloud-kitchen", "takeaway", "cash-on-delivery", "open-source", "javascript", "demo", "small-business", "pakistan", "localstorage", "no-build"],
+  "screens": [
+    { "name": "Customer order", "path": "demo/#/order", "text": "The customer's phone: menu with search, order, delivery area and fee, cash on delivery or bank transfer, then live order tracking with the rider's name.", "shot": "2-customer-order.png" },
+    { "name": "Dispatch board", "path": "demo/#/dispatch", "text": "Every open order in New, Cooking, Ready for pickup and On the way, with due times, late warnings, rider assignment, order details, a delivery slip and today's delivered list.", "shot": "1-dispatch.png" },
+    { "name": "Rider app", "path": "demo/#/rider?id=r3", "text": "What a rider sees on their phone: deliveries with address and call button, cash to collect, Picked up and Delivered buttons, and cash to hand in.", "shot": "5-rider-app.png" },
+    { "name": "Riders", "path": "demo/#/riders", "text": "Every rider's status now, deliveries, ride time and on-time count for today, cash each rider holds, taking the cash in, shifts, and adding riders.", "shot": "6-riders.png" },
+    { "name": "Delivery time report", "path": "demo/#/report", "text": "Average order to door time, on-time rate, late orders, time spent in the kitchen, waiting for a rider and on the road, by hour, day, rider and area.", "shot": "7-report.png" },
+    { "name": "Menu and settings", "path": "demo/#/settings", "text": "Restaurant name and phone, currency, promised delivery time, delivery areas with fees, and the menu with prices and dishes not available today.", "shot": "8-settings.png" }
+  ],
+  "tip": "Open the dispatch board on your laptop and the customer screen or the rider app in a second tab or window of the same browser, then place an order, assign a rider and watch each screen update.",
+  "features": [
+    { "title": "Dispatch board", "text": "Orders move through New, Cooking, Ready for pickup and On the way with one tap, and every move can be undone." },
+    { "title": "Assign a rider", "text": "Pick from free riders first; riders already going to the same area are marked so you can send two orders together." },
+    { "title": "Due times and late warnings", "text": "Each order shows when it is due from your promised delivery time, turns amber when time is short and red when it is late." },
+    { "title": "Rider app", "text": "Riders see the address, a call button, what to collect and big Picked up and Delivered buttons on their phone." },
+    { "title": "Customer ordering and tracking", "text": "Customers order from their phone, choose their area for the delivery fee and follow the order until it arrives." },
+    { "title": "Phone orders", "text": "Staff enter orders taken on the phone with the same simple form, and they land on the board like app orders." },
+    { "title": "Cash with riders", "text": "See how much cash each rider has collected and record it when they hand it in at the counter." },
+    { "title": "Bank transfer check", "text": "Orders paid by bank transfer stay marked until staff confirm the transfer, so riders know whether to collect." },
+    { "title": "Delivery time report", "text": "Order to door time split into kitchen, waiting for a rider and on the road, with on-time rate, late orders, riders and areas." },
+    { "title": "Delivery slip", "text": "Print a slip with the address, items, total and what to collect for the rider to carry." },
+    { "title": "New order chime", "text": "The board and the rider app play a short sound for new orders and new deliveries once sound is turned on, with a switch to mute it." },
+    { "title": "Live sync", "text": "Screens open in the same browser update each other within a second, with no server." }
+  ],
+  "howItWorks": [
+    "A customer orders on their phone, or staff enter a phone order, and it lands in New on the dispatch board with a chime.",
+    "The kitchen starts cooking and marks the order ready, and the board shows how long each order has left before it is late.",
+    "Dispatch assigns a free rider; the order appears on that rider's phone at once.",
+    "The rider taps Picked up, rides to the customer, collects the cash and taps Delivered.",
+    "The customer follows each step on their phone, with the rider's name and a call button.",
+    "Back at the counter, the rider hands in the cash and staff record it on the riders screen.",
+    "The owner checks the delivery time report to see where the minutes go and which areas or hours run late."
+  ],
+  "faq": [
+    { "q": "What is a delivery dispatch system for a restaurant?", "a": "It is a screen that shows every delivery order and who is taking it. Staff see which orders are cooking, which are ready and waiting for a rider, and which are on the way, so no order is forgotten and riders are sent in a sensible order." },
+    { "q": "How do riders get their orders?", "a": "When dispatch assigns an order, it shows on that rider's phone in the rider app with the address, the customer's number and the amount to collect. In this demo the rider app works in the same browser; a real setup needs a small server so each rider's phone gets the order." },
+    { "q": "How is the delivery time worked out?", "a": "Each order records when it was placed, ready, picked up and delivered. Order to door is the time from placed to delivered, and the report splits it into kitchen, waiting for a rider and road time, and compares it with the promised time you set." },
+    { "q": "Does it track riders on a map?", "a": "No. There is no GPS or map in this demo. The board shows each rider's status and orders, and the rider taps Picked up and Delivered, which gives the times for the report." },
+    { "q": "How does it handle cash on delivery?", "a": "The rider app shows the amount to collect. After delivery the cash is counted against the rider, and when the rider hands it in, staff tap Take cash on the riders screen to record it." },
+    { "q": "Can I set my own delivery areas and fees?", "a": "Yes. On the settings screen you add areas with a rough distance and your own delivery fee, and the customer picks their area when ordering. The demo fees and menu prices are made up." }
+  ],
+  "customize": "`demo/data.js` (menu, delivery areas, riders, sample orders and settings). The look is in `demo/styles.css`.",
+  "limits": "This is a demo with no server, so data lives in one browser: customers' phones, riders' phones and the dispatch laptop do not share orders with each other. A real setup needs a small server and database for that, plus a way to send new orders to riders' phones. There is no GPS tracking or map, no route planning and no SMS to customers. There are no staff or rider accounts, so anyone with the link can open every screen. There are no online or card payments; orders are cash on delivery or bank transfer that staff confirm by hand. Delivery fees, prices and the promised time are sample values that you set yourself.",
+  "videoDate": "2026-12-30"
+}

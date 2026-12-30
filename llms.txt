@@ -1,0 +1,32 @@
+# Food Delivery Dispatch
+
+> Food Delivery Dispatch is a free, open-source delivery dispatch board for restaurants that shows every incoming delivery order, lets you assign a rider and follows each order from cooking to the customer's door. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+- [Live demo](https://asimcreative.github.io/food-delivery-dispatch/)
+- [Customer order](https://asimcreative.github.io/food-delivery-dispatch/demo/#/order): The customer's phone: menu with search, order, delivery area and fee, cash on delivery or bank transfer, then live order tracking with the rider's name.
+- [Dispatch board](https://asimcreative.github.io/food-delivery-dispatch/demo/#/dispatch): Every open order in New, Cooking, Ready for pickup and On the way, with due times, late warnings, rider assignment, order details, a delivery slip and today's delivered list.
+- [Rider app](https://asimcreative.github.io/food-delivery-dispatch/demo/#/rider?id=r3): What a rider sees on their phone: deliveries with address and call button, cash to collect, Picked up and Delivered buttons, and cash to hand in.
+- [Riders](https://asimcreative.github.io/food-delivery-dispatch/demo/#/riders): Every rider's status now, deliveries, ride time and on-time count for today, cash each rider holds, taking the cash in, shifts, and adding riders.
+- [Delivery time report](https://asimcreative.github.io/food-delivery-dispatch/demo/#/report): Average order to door time, on-time rate, late orders, time spent in the kitchen, waiting for a rider and on the road, by hour, day, rider and area.
+- [Menu and settings](https://asimcreative.github.io/food-delivery-dispatch/demo/#/settings): Restaurant name and phone, currency, promised delivery time, delivery areas with fees, and the menu with prices and dishes not available today.
+- [Demo video](https://asimcreative.github.io/food-delivery-dispatch/docs/demo.mp4)
+- [Source code](https://github.com/asimcreative/food-delivery-dispatch)
+
+## Features
+
+- Dispatch board: Orders move through New, Cooking, Ready for pickup and On the way with one tap, and every move can be undone.
+- Assign a rider: Pick from free riders first; riders already going to the same area are marked so you can send two orders together.
+- Due times and late warnings: Each order shows when it is due from your promised delivery time, turns amber when time is short and red when it is late.
+- Rider app: Riders see the address, a call button, what to collect and big Picked up and Delivered buttons on their phone.
+- Customer ordering and tracking: Customers order from their phone, choose their area for the delivery fee and follow the order until it arrives.
+- Phone orders: Staff enter orders taken on the phone with the same simple form, and they land on the board like app orders.
+- Cash with riders: See how much cash each rider has collected and record it when they hand it in at the counter.
+- Bank transfer check: Orders paid by bank transfer stay marked until staff confirm the transfer, so riders know whether to collect.
+- Delivery time report: Order to door time split into kitchen, waiting for a rider and on the road, with on-time rate, late orders, riders and areas.
+- Delivery slip: Print a slip with the address, items, total and what to collect for the rider to carry.
+- New order chime: The board and the rider app play a short sound for new orders and new deliveries once sound is turned on, with a switch to mute it.
+- Live sync: Screens open in the same browser update each other within a second, with no server.
+
+## Limits
+
+This is a demo with no server, so data lives in one browser: customers' phones, riders' phones and the dispatch laptop do not share orders with each other. A real setup needs a small server and database for that, plus a way to send new orders to riders' phones. There is no GPS tracking or map, no route planning and no SMS to customers. There are no staff or rider accounts, so anyone with the link can open every screen. There are no online or card payments; orders are cash on delivery or bank transfer that staff confirm by hand. Delivery fees, prices and the promised time are sample values that you set yourself.

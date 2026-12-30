@@ -1,0 +1,14 @@
+{
+  "name": "food-delivery-dispatch",
+  "version": "1.0.0",
+  "description": "Restaurant delivery dispatch: assign riders, track orders and times",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs && node scripts/build.mjs --check"
+  }
+}
